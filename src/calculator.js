@@ -15,12 +15,7 @@ export function divide(a, b) {
  }
  return a / b;
 }
-export function multiply(a2, b2) {
- return a2 * b2;
-}
-export function multiply(a, b) {
- return a % b;
-}
+
 
 const operations = { add, subtract, multiply, divide };
 /**
