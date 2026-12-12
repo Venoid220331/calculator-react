@@ -16,6 +16,7 @@ export function divide(a, b) {
  return a / b;
 }
 
+
 const operations = { add, subtract, multiply, divide };
 /**
 * Виконує операцію за її назвою: add, subtract, multiply, divide.
